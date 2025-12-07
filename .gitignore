@@ -1,0 +1,36 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python virtual environment
+.venv/
+venv/
+env/
+.env/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Training data (don't commit images)
+
+# Generated files (can be recreated)
+models/
+results/
+
+# OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# MyPy cache
+.mypy_cache/
+
+# Jupyter
+.ipynb_checkpoints
+README.md
